@@ -1,9 +1,9 @@
 [Versión 0.7.2]: #
 # discloud - Nube distribuida privada de código abierto
 
-Discloud ([discloud.es](https://discloud.es)) es una nube distribuida, autohosteada, independiente y de código abierto. Estas características la hacen única:
-- Distribuida -> Los datos estan en distintos lugares, resiliente ante fallos
-- Privada (autohosteada) -> Posees tus propios datos, tienes pleno control
+Discloud ([discloud.es](https://discloud.es)) es una nube distribuida, auto-hospedada (self-hosted), independiente y de código abierto. Estas características la hacen única:
+- Distribuida -> Los datos están en distintos lugares, resiliente ante fallos
+- Privada (self-hosted) -> Posees tus propios datos, tienes pleno control
 - Independiente -> No necesita servicios de terceros para poder funcionar
 - Código abierto -> Puedes revisar el código que ejecutarás
 
@@ -14,7 +14,7 @@ Estamos en los inicios del desarrollo del proyecto. Se ha dedicado mucho tiempo 
 ### Ficheros
 - discloud.cpp: Fichero principal del proyecto (servidor)
 - clienteDiscloud.cpp: Fichero principal del proyecto (cliente)
-- namespaces.hpp: Fichero que incluye cabecesas comunes a ficheros
+- namespaces.hpp: Fichero que incluye cabeceras comunes a ficheros
 - includes.hpp: Fichero que contiene includes comunes a ficheros
 - makefile: Fichero Make para compilar de diferentes modos.
 - discloudLib/ : Directorio que contiene las librerías de Discloud
