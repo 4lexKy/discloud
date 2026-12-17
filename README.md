@@ -33,23 +33,14 @@ En el estado actual del proyecto no necesita instalación
 - `Make`
 
 ### Dependencias
-Sí, tiene dependencias de las siguientes librerías:
 
-- fstream
-- iostream
-- string
-- cstring
-- cstdio
-- vector
-- experimental/filesystem
-- chrono
-- thread
-- fcntl.h
-- unistd.h
-- sys/types.h
-- sys/stat.h
-- dirent.h
-- ctime
+Programa en C++ sin dependencias externas: utiliza únicamente la librería estándar de C++ y llamadas a POSIX.
+
+- **Librería estándar de C++**: `iostream`, `fstream`, `string`, `vector`,
+  `chrono`, `thread`, `experimental/filesystem`
+- **Cabeceras de compatibilidad C**: `cstring`, `cstdio`, `ctime`
+- **POSIX** (solo sistemas unix-like): `fcntl.h`, `unistd.h`,
+  `sys/types.h`, `sys/stat.h`, `dirent.h`
 
 ### Sistemas operativos compatibles
 Probado en:
