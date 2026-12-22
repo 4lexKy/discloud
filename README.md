@@ -1,5 +1,9 @@
-[Versión 0.7.2]: #
+[Versión 0.7.3]: #
 # discloud - Nube distribuida privada de código abierto
+
+[![C++17](resources/readme/C++-17-royalblue.svg?style=plastic.svg)](https://en.cppreference.com/w/cpp/17)
+[![Make](https://img.shields.io/badge/Make-4.4.1-yellow.svg)](https://www.gnu.org/software/make/manual/make.html)
+[![GPL](https://img.shields.io/badge/License-GPLv2-green.svg)](https://www.gnu.org/licenses/old-licenses/gpl-2.0.en.html)
 
 Discloud ([discloud.es](https://discloud.es)) es una nube distribuida, auto-hospedada (self-hosted), independiente y de código abierto. Estas características la hacen única:
 - Distribuida -> Los datos están en distintos lugares, resiliente ante fallos
